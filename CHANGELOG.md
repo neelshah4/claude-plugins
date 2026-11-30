@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.17] - 2026-11-29
+
+### Changed
+- Pinned prompt-optimizer v2026.11.29: the Long-Run Harness gains a team-run step, and a check is trusted only after it has been seen to fail on the fault.
+
 ## [1.4.16] - 2026-11-27
 
 ### Changed
