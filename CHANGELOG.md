@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.18] - 2026-11-30
+
+### Changed
+- Pinned fabrication-audit v2026.11.30, citation-verification v2026.11.30 and icu-clinical-consult v1.3.4. In the two verification skills, dispatching the bundled auditor or verifier subagent is now required when the `Agent`/`Task` tool is available; an inline run happens only where no Agent tool exists, and the output says so. icu-clinical-consult changes only its bundled `fabrication-audit` copy. prompt-optimizer unchanged.
+
 ## [1.4.17] - 2026-11-29
 
 ### Changed

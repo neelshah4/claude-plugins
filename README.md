@@ -25,9 +25,9 @@ Every entry is pinned to a release tag, so an install is reproducible.
 
 | Plugin | Version | Does |
 |---|---|---|
-| [icu-clinical-consult](https://github.com/neelshah4/claude-icu-clinical-consult) | 1.3.3 | Four independent critical-care specialists reconciled by a synthesizer |
-| [citation-verification](https://github.com/neelshah4/claude-citation-verification) | 2026.11.27.1 | Checks every PMID, DOI, PMC, arXiv, and NCT identifier against live sources |
-| [fabrication-audit](https://github.com/neelshah4/claude-fabrication-audit) | 2026.11.27 | Verifies doses, thresholds, percentages, and other retrievable values |
+| [icu-clinical-consult](https://github.com/neelshah4/claude-icu-clinical-consult) | 1.3.4 | Four independent critical-care specialists reconciled by a synthesizer |
+| [citation-verification](https://github.com/neelshah4/claude-citation-verification) | 2026.11.30 | Checks every PMID, DOI, PMC, arXiv, and NCT identifier against live sources |
+| [fabrication-audit](https://github.com/neelshah4/claude-fabrication-audit) | 2026.11.30 | Verifies doses, thresholds, percentages, and other retrievable values |
 | [prompt-optimizer](https://github.com/neelshah4/claude-prompt-optimizer) | 2026.11.29 | Structures a request before Claude produces content, with enforcement hooks |
 
 Two versioning schemes, deliberately. `icu-clinical-consult` carries a semantic version because the underlying skill does. The other three are calendar-versioned, because those skills are dated rather than numbered. **Each plugin's version matches its skill's own declared version** — nothing is renumbered for cosmetic tidiness.
