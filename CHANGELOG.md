@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.19] - 2026-12-02
+
+### Changed
+- Pinned prompt-optimizer v2026.12.2: parallel generate, search and judge agents run blind, a rejected approach moves to the next alternative, and a hillclimb winner must survive a confirm run. Other plugins unchanged.
+
 ## [1.4.18] - 2026-11-30
 
 ### Changed
