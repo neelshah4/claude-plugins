@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.20] - 2026-12-11
+
+### Changed
+- Pinned prompt-optimizer v2026.12.11: the block's `<instructions>` element becomes `<goal>` (prose on small tasks, numbered stages with checks and loop stop rules on large ones), `<critical>` is removed, and intake gains a Large-build tier of 3 to 15 questions with a gap floor. Other plugins unchanged.
+
 ## [1.4.19] - 2026-12-02
 
 ### Changed
