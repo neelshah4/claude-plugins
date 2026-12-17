@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.21] - 2026-12-17
+
+### Changed
+- Pinned prompt-optimizer v2026.12.17: adds a Plan Step content gate (on Large-build work only, after intake, the skill enters plan mode and holds edits until you approve the plan) and a Scope and Check Lines gate. No change to when the skill fires. Other plugins unchanged.
+
 ## [1.4.20] - 2026-12-11
 
 ### Changed
