@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.22] - 2026-12-20
+
+### Changed
+- Pinned prompt-optimizer v2026.12.20: adds one eval guard, so a reviser in a review-and-revise loop never sees the judge's score and is never rewarded for cutting a limitation. No change to when the skill fires. Other plugins unchanged.
+
 ## [1.4.21] - 2026-12-17
 
 ### Changed
