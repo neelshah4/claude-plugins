@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.23] - 2026-12-23
+
+### Changed
+- Pinned prompt-optimizer v2026.12.23: removes a handoff to a separate plugin that had gone unused, and corrects one note that contradicted the rules. No change to when the skill fires. Other plugins unchanged.
+
 ## [1.4.22] - 2026-12-20
 
 ### Changed
