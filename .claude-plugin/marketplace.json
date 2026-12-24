@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins for academic and clinical work: critical-care consults, citation verification, fabrication auditing, and prompt optimization.",
-    "version": "1.4.23"
+    "version": "1.4.24"
   },
   "plugins": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "citation-verification",
       "description": "Verifies every PMID, DOI, PMC, arXiv, and NCT identifier against PubMed, Crossref, OpenAlex, and Semantic Scholar. Replaces anything unverifiable with [CITATION NEEDED].",
-      "version": "2026.11.30",
+      "version": "2026.12.23",
       "author": {
         "name": "Neel Shah, MD, MSc"
       },
@@ -53,7 +53,7 @@
         "source": "git-subdir",
         "url": "https://github.com/neelshah4/claude-citation-verification.git",
         "path": ".",
-        "ref": "v2026.11.30"
+        "ref": "v2026.12.23"
       }
     },
     {

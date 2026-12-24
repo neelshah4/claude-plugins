@@ -2,6 +2,11 @@
 
 All notable changes to this marketplace are documented here.
 
+## [1.4.24] - 2026-12-23
+
+### Changed
+- Pinned citation-verification v2026.12.23: fixes a false `NOT-FOUND` on DOIs with encoded brackets and a false `WRONG-ID` on quoted wording, reads the year of a reference-list entry from its journal segment, and tightens the year rule. Other plugins unchanged.
+
 ## [1.4.23] - 2026-12-23
 
 ### Changed
